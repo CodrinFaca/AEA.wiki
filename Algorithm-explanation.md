@@ -20,7 +20,7 @@ Step 4.
 Step 5. 
 The reevaluation queue is now empty, but there are still Sudoku squares with no value.
 	If there is a state saved for the Sudoku board, restore it to that state and choose another value from the savepoint element. Otherwise, from the SavePoint element (it has the least number of possible values), save the state of the Sudoku board and select a random possible value. 
-Add the row, column and inner square of the element’s location to the reevaluation queue. And execute step 4.
+Add the row, column and inner square of the element’s location to the reevaluation queue. And execute step 4.  
 Step 6. Print board
 
 ## Tabu Search
@@ -30,17 +30,17 @@ Output: board with the least number of conflicts
 
 Step 1:
 Fill empty positions on board square by square (inner square) sequentially: 
-1	********5********	2
-********7********	3	4
-********9********	6	8
-*bold numbers represent input
+1	**5**	2  
+**7**	3	4  
+**9**	6	8  
+*bold numbers represent input  
 Step 2: mark current board as best board. 
 Step 3: While max iterations not reached and there are still conflicts,
 Generate neighborhood and their scores of current board (2 boards are neighbors if the only difference between could be corrected by swapping 2 numbers; score is computed by the number of conflicts / row, column and square).  Sort list by score. Reset Penalty to 0; Else, step 6
 	 
-1	********5	5********
-********3	3********	4
-********6	6********	8
+1	********5	5********  
+********3	3********	4  
+********6	6********	8  
 *conflict example: 3 conflicts (3 duplicates); Input values do not suffer swapping.
 Step 4: For each movement in the neighborhood, calculate penalty (frequency of movement in the long term list). If the short term list doesn’t contain the movement OR the score of the neighborhood is better than the current best board score, apply the movement to the current board, add the movement to both short and long term lists.
 Step 5: If the current board’s score is better than the current best’s score, mark current one as best.
