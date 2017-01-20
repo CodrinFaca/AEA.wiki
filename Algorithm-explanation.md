@@ -28,7 +28,7 @@ Input: 9 x 9 sudoku board
 Output: board with the least number of conflicts  
 
 Step 1:
-Fill empty positions on board square by square (inner square) sequentially: 
+Fill empty positions on board square by square (inner square) sequentially:  
 1	**5**	2  
 **7**	3	4  
 **9**	6	8  
