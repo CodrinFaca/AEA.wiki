@@ -52,3 +52,6 @@ Step 1: Initialize board
 Step 2: Doing a depth first search in the solution space, every time a solution is assigned, we check with the remaining domain (to see if there is a violation of the all different constraint). If the domain becomes empty (there are no valid values for the next assignment), backtracking is done to the last decision point (location where assignment was made where the domain length was > 1).  
 Step 3: print result  
 http://allantech.blogspot.ro/2007/05/solving-sudokus-as-csp-with-forward.html 
+
+## Coparison:  
+https://docs.google.com/spreadsheets/d/1kE5gt7tgs_RK8JX2TTOYT-d4M4ZPfvRhPmbVVgfhrAw/edit#gid=1648249957
